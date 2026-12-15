@@ -1,0 +1,31 @@
+@import url("https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=EB+Garamond:wght@500&display=swap");
+:root:root:root{--bg:#0b0f14;--panel:#111820;--ink:#f6ead0;--line:#a8853f;--accent:#ffd978;color-scheme:dark}
+body{font:500 15px "EB Garamond",Georgia,serif;background:#0b0f14}
+body::before{content:"";position:fixed;inset:0;z-index:-1;
+  background:linear-gradient(#0000,#0008),url("https://i.pinimg.com/736x/8a/55/bf/8a55bf6dec5b11960a993314f1b2cfac.jpg") center/cover;
+  animation:breathe 25s ease-in-out infinite alternate}
+header,aside{margin:6px;border:3px double var(--line);border-radius:14px;background:#111820b3;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+aside b{font:700 17px "Cinzel Decorative",serif;color:var(--accent);text-align:center}
+button{border-color:var(--line);transition:.2s}
+button:not(:disabled):hover{transform:translateY(-2px);box-shadow:0 0 14px #ffd978aa}
+.canvas{border:8px double #c9a45c;border-radius:18px;overflow:hidden;box-shadow:0 20px 50px #000a,0 0 30px #ffd97855}
+.canvas [data-node]{animation:summon .5s ease-out}
+.canvas .sel{outline:2px solid #c9862b;animation:aura 1.5s ease-in-out infinite alternate}
+.app::after{content:"";position:fixed;inset:0;pointer-events:none;
+  background-image:radial-gradient(2px 2px at 30px 40px,#ffe9a0,transparent),radial-gradient(3px 3px at 150px 120px,#fff6cf,transparent);
+  background-size:230px 230px;animation:drift 18s linear infinite}
+.ghost{background:#111820;border:1px solid var(--accent);box-shadow:0 0 18px #ffd978}
+.line,.handle{background:#ffd978;box-shadow:0 0 10px #ffd978}
+@keyframes breathe{to{transform:scale(1.1)}}
+@keyframes drift{to{background-position:230px -230px}}
+@keyframes summon{from{opacity:0;transform:scale(.85);filter:brightness(2)}}
+@keyframes aura{from{box-shadow:0 0 4px #ffd978}to{box-shadow:0 0 18px #ffb347}}.canvas{max-width:780px}
+body::before{filter:brightness(.65)}
+body::before{background-position:center bottom}
+.canvas{max-width:560px;margin:0 0 0 auto;border-color:#a8713f;box-shadow:0 20px 50px #000a,0 0 24px #d99a5b66}
+.canvas>[data-node="root"]{background-image:radial-gradient(ellipse,#fff0 50%,#7a4a2455);min-height:240px}
+.canvas .box:empty::after{content:"⚔ Begin your legend here ⚔";color:#6b4222;font:700 18px "Cinzel Decorative",serif}
+:root:root:root{--line:#a8713f;--accent:#e8b87a}
+.ghost,.line,.handle{box-shadow:0 0 14px #e8b87a}
+.line,.handle{background:#e8b87a}
+.canvas>[data-node="root"]{filter:sepia(.25) brightness(.92)}
