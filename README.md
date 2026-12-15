@@ -1,12 +1,18 @@
-# React + Vite
+# Fantasy Website Builder
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A drag-and-drop visual website builder made with React and Vite.
 
-Currently, two official plugins are available:
+## Features
+- Components: Heading, Text, Image, Button, Card, Container
+- Edit, style and resize elements
+- Desktop, tablet and mobile preview
+- Undo and redo
+- Save and load with Local Storage
+- Export HTML and CSS
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## React concepts
+Recursive components, useReducer, Context API, custom hooks, dynamic rendering, interact.js
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Run it
+    npm install
+    npm run dev
